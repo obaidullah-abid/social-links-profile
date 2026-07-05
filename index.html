@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Social links profile</title>
+
+    <style>
+      *,
+      ::after,
+      ::before {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+      .container {
+        max-width: 80rem;
+        width: 100%;
+        height: 40rem;
+        background-color: #141414;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+      .card {
+        font-size: 14px;
+        max-width: 21rem;
+        width: 100%;
+        /* background-color: white; */
+        background-color: #1f1f1f;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 25px;
+        border-radius: 10px;
+        font-family: specimen;
+        font-weight: bold;
+      }
+      .card header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+      }
+      .card img {
+        width: 50px;
+        border-radius: 30px;
+        /* display: inline-block; */
+      }
+      header h1 {
+        color: white;
+      }
+      section {
+        margin: 20px 0px;
+        font-size: 14px;
+        color: #bab6b6;
+      }
+      header p {
+        color: #c5f82a;
+      }
+      nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+      }
+      .btn {
+        display: block;
+        width: 100%;
+        text-decoration: none;
+        text-align: center;
+        color: white;
+        background-color: #333333;
+        padding: 0.8rem 5rem;
+        border-radius: 8px;
+        transition: 0.3s;
+      }
+      nav a:hover {
+        background-color: #c5f82a;
+        color: black;
+      }
+      @font-face {
+        font-family: specimen;
+        src: url(./assets/fonts/static/Inter-SemiBold.ttf);
+      }
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <article class="card">
+          <header>
+            <img
+              src="./assets/images/avatar-jessica.jpeg"
+              alt="Jessica Randall"
+            />
+            <h1>Jessica Randall</h1>
+            <p class="address">London, United Kingdom</p>
+          </header>
+          <section>"Front-end developer and avid reader."</section>
+
+          <nav>
+            <a href="#" class="btn">GitHub</a>
+            <a href="#" class="btn">Frontend Mentor</a>
+            <a href="#" class="btn">LinkedIn</a>
+            <a href="#" class="btn">Twitter</a>
+            <a href="#" class="btn">Instagram</a>
+          </nav>
+        </article>
+      </div>
+    </main>
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="abidobaidullah340@gmail.com">obaidullah abid</a>.
+    </footer>
+  </body>
+</html>
